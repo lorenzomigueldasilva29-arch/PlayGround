@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Project Sandbox 3D — Vila Aurora</title>
+<meta name="theme-color" content="#101a1c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game"><canvas id="scene"></canvas>
+<div class="topbar"><div class="brand"><div class="brand-icon">S<span>3</span></div><div><b>PROJECT SANDBOX</b><small>VILA AURORA · 03</small></div></div><div class="location"><i></i><span>BAIRRO DO SOL</span><b>12:48</b></div><div class="top-actions"><button id="weatherBtn" title="Alternar clima">☼ <span>CLIMA SECO</span></button><button id="qualityBtn" title="Qualidade gráfica">◈ <span>ALTA</span></button><button id="soundBtn" title="Som">♫</button></div></div>
+<section class="mission"><div class="mission-kicker"><span class="pulse"></span> MUNDO ABERTO <span class="line"></span> <span id="weatherLabel">SOL ENTRE NUVENS</span></div><h1>Uma cidade.<br><em>Suas regras.</em></h1><p>Explore, dirija e transforme<br>seu pedaço de Vila Aurora.</p><div class="mission-progress"><div><span>EXPLORAÇÃO</span><b id="explorePct">12%</b></div><div class="progress"><i id="progressFill"></i></div></div></section>
+<div class="hud-right"><div class="compass"><div class="compass-ring"><span>N</span><span>E</span><span>S</span><span>W</span><div class="needle"></div></div><small>BAIRRO DO SOL</small></div><div class="minimap"><canvas id="map" width="180" height="180"></canvas><span class="map-player"></span><div class="map-label">MAPA LOCAL <b>↗</b></div></div></div>
+<div class="status-row"><div class="status-card"><div class="avatar">●</div><div><small>ESTADO</small><b id="stateLabel">A PÉ · EXPLORANDO</b></div><div class="status-divider"></div><div class="stat"><small>ENERGIA</small><b>▰▰▰▰▰</b></div></div><div class="speed-card" id="speedCard"><span>KM/H</span><b id="speed">000</b><i>●</i></div></div>
+<div class="toast" id="toast"><span>✦</span><b>Bem-vindo à Vila Aurora</b><small>Explore à vontade. A cidade é sua.</small></div>
+<div class="interaction" id="interaction"><kbd>E</kbd><span>ENTRAR NO VEÍCULO</span></div>
+<div class="object-panel" id="objectPanel"><div><span class="panel-kicker">MODO CONSTRUÇÃO</span><button id="closePanel">×</button></div><h3 id="objectTitle">Objeto</h3><p>Arraste para mover · R para girar</p><div class="object-actions"><button id="rotateBtn">↻ Girar 45°</button><button id="dropBtn">✓ Soltar</button></div></div>
+<div class="bottom"><div class="controls"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVER</span></div><div><kbd>SHIFT</kbd><span>CORRER</span></div><div><kbd>E</kbd><span>INTERAGIR</span></div><div><kbd>R</kbd><span>GIRAR OBJETO</span></div><div><kbd>F</kbd><span>FARÓIS</span></div></div><div class="hint"><span class="mouse-icon">⌖</span> ARRASTE A CÂMERA <i></i> SCROLL PARA ZOOM</div></div>
+<div class="loading" id="loading"><div class="loader-mark">S<span>3</span></div><b>VILA AURORA</b><small>PREPARANDO A CIDADE…</small><div class="load-line"><i></i></div></div>
+</main><script type="module" src="game.js"></script>
+</body></html>
